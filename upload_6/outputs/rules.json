@@ -1,0 +1,30 @@
+{
+  "version": "2.0",
+  "rules": [
+    [
+      "R1",
+      "worst = min(phys_rul, ml_p10) <= SEV_CRITICAL",
+      "CRITICAL work order, always auto (safety)"
+    ],
+    [
+      "R2",
+      "contested (evidence score > threshold) or bad_data or unseen regime",
+      "send to planner (exception)"
+    ],
+    [
+      "R3",
+      "ml_p10 <= SEV_HIGH",
+      "HIGH work order"
+    ],
+    [
+      "R4",
+      "onset or ml_p10 <= SEV_MEDIUM",
+      "MEDIUM inspection work order"
+    ],
+    [
+      "R5",
+      "otherwise",
+      "LOW: keep monitoring"
+    ]
+  ]
+}

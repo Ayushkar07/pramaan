@@ -1,0 +1,123 @@
+{
+  "description": "Does the second witness earn its place?  Risk-coverage study of the agent's gate.\n\nFor every cycle we rank cases by a gate score (low = act alone) and keep the most confident share.\nAURC = area under the risk-coverage curve of absolute RUL error (lower = better gate).\nCompared gates: the ML's own calibrated band width vs. band width + physics disagreement (PRAMAAN's evidence score).\nConditions: normal (held-out FD001 engines), unseen fault mode (FD001 model on FD003 engines),\nand a slowly drifting sensor that the physics witness does not read.",
+  "conditions": {
+    "normal (held-out FD001 engines)": {
+      "rows": 4104,
+      "ml_mae": 6.19780271730807,
+      "ml_band_coverage": 0.8284600389863548,
+      "physics_mae": 10.870901527955679,
+      "large_error_rate": 0.043859649122807015,
+      "gates": {
+        "ml_band_only": {
+          "aurc": 2.748049337044201,
+          "mae_keep50": 2.5669136914631157,
+          "large_err_rate_keep50": 0.003898635477582846,
+          "mae_keep70": 3.8334037432410826,
+          "large_err_rate_keep70": 0.01532033426183844,
+          "mae_keep80": 4.609515329767752,
+          "large_err_rate_keep80": 0.02436795613767895,
+          "large_errors_flagged_at_30pct_review": 0.7555555555555555
+        },
+        "physics_disagreement_only": {
+          "aurc": 3.241797432488227,
+          "mae_keep50": 3.340165416426415,
+          "large_err_rate_keep50": 0.019005847953216373,
+          "mae_keep70": 4.637763151935615,
+          "large_err_rate_keep70": 0.027506963788300837,
+          "mae_keep80": 5.229335173385564,
+          "large_err_rate_keep80": 0.029241547365214744,
+          "large_errors_flagged_at_30pct_review": 0.5611111111111111
+        },
+        "evidence_score": {
+          "aurc": 2.740519204217579,
+          "mae_keep50": 2.5864498251917682,
+          "large_err_rate_keep50": 0.008284600389863547,
+          "mae_keep70": 3.9969638035815596,
+          "large_err_rate_keep70": 0.017757660167130918,
+          "mae_keep80": 4.667356435985434,
+          "large_err_rate_keep80": 0.024063356685957965,
+          "large_errors_flagged_at_30pct_review": 0.7166666666666667
+        }
+      }
+    },
+    "unseen fan fault (FD001 model on FD003 engines)": {
+      "rows": 24720,
+      "ml_mae": 8.273496379969426,
+      "ml_band_coverage": 0.7349110032362459,
+      "physics_mae": 11.507935913248884,
+      "large_error_rate": 0.06654530744336569,
+      "gates": {
+        "ml_band_only": {
+          "aurc": 3.67957548848718,
+          "mae_keep50": 3.338707511788739,
+          "large_err_rate_keep50": 0.016181229773462782,
+          "mae_keep70": 5.599238518507302,
+          "large_err_rate_keep70": 0.03247803975959316,
+          "mae_keep80": 6.547815378861151,
+          "large_err_rate_keep80": 0.03989684466019418,
+          "large_errors_flagged_at_30pct_review": 0.6583586626139818
+        },
+        "physics_disagreement_only": {
+          "aurc": 3.545709244758695,
+          "mae_keep50": 3.188270143629418,
+          "large_err_rate_keep50": 0.010194174757281554,
+          "mae_keep70": 5.312816569186434,
+          "large_err_rate_keep70": 0.018030513176144243,
+          "mae_keep80": 6.493192561390343,
+          "large_err_rate_keep80": 0.027305825242718445,
+          "large_errors_flagged_at_30pct_review": 0.8103343465045593
+        },
+        "evidence_score": {
+          "aurc": 3.357043649937245,
+          "mae_keep50": 2.7535806355074453,
+          "large_err_rate_keep50": 0.004611650485436893,
+          "mae_keep70": 5.117944764996192,
+          "large_err_rate_keep70": 0.018030513176144243,
+          "mae_keep80": 6.368020870000983,
+          "large_err_rate_keep80": 0.032059061488673136,
+          "large_errors_flagged_at_30pct_review": 0.8103343465045593
+        }
+      }
+    },
+    "drifting sensor Nc (not read by physics)": {
+      "rows": 4104,
+      "ml_mae": 13.814482297327682,
+      "ml_band_coverage": 0.6342592592592593,
+      "physics_mae": 11.573814093869396,
+      "large_error_rate": 0.20565302144249512,
+      "gates": {
+        "ml_band_only": {
+          "aurc": 5.522855791250463,
+          "mae_keep50": 4.224688762636199,
+          "large_err_rate_keep50": 0.03070175438596491,
+          "mae_keep70": 8.458542747580847,
+          "large_err_rate_keep70": 0.10271587743732591,
+          "mae_keep80": 10.70397171627942,
+          "large_err_rate_keep80": 0.14285714285714285,
+          "large_errors_flagged_at_30pct_review": 0.6504739336492891
+        },
+        "physics_disagreement_only": {
+          "aurc": 5.546241875154134,
+          "mae_keep50": 4.949840347093367,
+          "large_err_rate_keep50": 0.043859649122807015,
+          "mae_keep70": 7.928749382222823,
+          "large_err_rate_keep70": 0.08495821727019498,
+          "mae_keep80": 9.449837163562755,
+          "large_err_rate_keep80": 0.11666159000913798,
+          "large_errors_flagged_at_30pct_review": 0.7109004739336493
+        },
+        "evidence_score": {
+          "aurc": 4.966344409839198,
+          "mae_keep50": 3.532084560924585,
+          "large_err_rate_keep50": 0.01364522417153996,
+          "mae_keep70": 7.619026797714218,
+          "large_err_rate_keep70": 0.08356545961002786,
+          "mae_keep80": 9.345548790854894,
+          "large_err_rate_keep80": 0.11483399329881207,
+          "large_errors_flagged_at_30pct_review": 0.7156398104265402
+        }
+      }
+    }
+  },
+  "drift_sensor": "s9"
+}

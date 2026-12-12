@@ -1,0 +1,5 @@
+subset,engines,rmse,rmse_uncapped_truth,nasa_score,coverage_80,below_p10,band_width_mean,physics_rmse,route_auto,route_planner,route_monitor,true_critical,critical_caught_auto,missed_urgent,early_pull_critical_true_gt40,rmse_corroborated,rmse_contested,cost_plan_at_p10,cost_plan_at_p50,cost_plan_at_p90,val_failures_without_critical_alert,val_critical_lead_min,val_critical_lead_median,val_critical_issued_too_early_gt40,val_rows_coverage_80
+FD001,100,11.4179,12.5369,209.5213,0.73,0.13,21.3235,20.1014,0.56,0.1,0.34,10,10,0,0,11.4525,11.1021,19.0354,38.857,90.9933,0,15.0,18.5,0,0.8285
+FD002,259,10.871,22.6552,563.754,0.7838,0.1158,23.1696,22.5241,0.5174,0.1313,0.3514,46,44,0,0,10.2912,14.12,20.4239,36.7155,97.7044,0,14.0,18.0,0,0.7956
+FD003,100,11.5423,13.1907,267.8181,0.73,0.18,20.0489,25.019,0.61,0.13,0.26,10,10,0,0,11.4471,12.1598,22.8604,43.38,109.0825,0,14.0,18.0,0,0.779
+FD004,248,12.1446,23.9818,858.2621,0.746,0.1573,21.9756,22.7031,0.5685,0.1048,0.3266,36,32,0,0,11.7977,14.7787,20.0772,41.2373,111.1723,0,12.0,19.5,2,0.8128
