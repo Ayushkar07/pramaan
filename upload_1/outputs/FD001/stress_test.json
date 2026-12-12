@@ -1,0 +1,41 @@
+{
+  "clean": {
+    "input_missing_values": 0,
+    "spikes_caught": 0,
+    "values_filled_short_gaps": 0,
+    "values_left_missing_long_gaps": 0,
+    "engines_flagged_bad_data_now": 0,
+    "rmse": 11.42,
+    "nasa_score": 209.5,
+    "coverage_80": 0.73,
+    "planner_rate": 0.09,
+    "missed_urgent": 0,
+    "critical_caught": "10/10"
+  },
+  "corrupted": {
+    "input_missing_values": 11687,
+    "spikes_caught": 1711,
+    "values_filled_short_gaps": 10717,
+    "values_left_missing_long_gaps": 1932,
+    "engines_flagged_bad_data_now": 1,
+    "rmse": 14.62,
+    "nasa_score": 259.8,
+    "coverage_80": 0.65,
+    "planner_rate": 0.36,
+    "missed_urgent": 0,
+    "critical_caught": "10/10"
+  },
+  "heavily corrupted": {
+    "input_missing_values": 34563,
+    "spikes_caught": 4491,
+    "values_filled_short_gaps": 30066,
+    "values_left_missing_long_gaps": 6672,
+    "engines_flagged_bad_data_now": 4,
+    "rmse": 20.33,
+    "nasa_score": 516.9,
+    "coverage_80": 0.56,
+    "planner_rate": 0.51,
+    "missed_urgent": 0,
+    "critical_caught": "10/10"
+  }
+}
