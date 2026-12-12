@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/*.txt
+outputs/*/bundle.joblib
+outputs/mlflow.db
+outputs/mlartifacts/
+mlartifacts/
+.venv/
