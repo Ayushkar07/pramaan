@@ -2,12 +2,14 @@
 
 Team Orca, IIT Patna · Tata Elxsi TELIPORT Season 4 · Case Study 1 (Predictive maintenance for a connected fleet)
 
-Two independent witnesses estimate every engine's remaining useful life (RUL):
+**Live prototype:** https://pramaan-orca.streamlit.app
+
+Two complementary witnesses estimate every engine's remaining useful life (RUL):
 
 * **Physics witness:** an HPC Health Index (T30, T50, Ps30, phi) and the damage law dD/dt = βD.
   The fleet prior on β is updated per engine (Bayesian linear regression with a forgetting factor).
 * **Data witness:** quantile gradient boosting (LightGBM) on rolling-window features. Bands are calibrated
-  by cross-conformal, Mondrian quantile regression, and TreeSHAP names the sensor drivers.
+  by conformalized quantile regression (Mondrian, per risk zone, calibrated on out-of-fold predictions), and TreeSHAP names the sensor drivers.
 
 A rule-based triage agent (plain Python, no LLM) cross-examines the two witnesses. Agreement plus a narrow band
 means the work order is raised automatically. Disagreement, bad data or an unseen regime sends the case to a
@@ -16,7 +18,7 @@ human planner. CRITICAL is never held back.
 ## Run it
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-train.txt   # training + MLflow (requirements.txt is the lighter set the hosted console uses)
 # put the NASA C-MAPSS files (train_FD00x.txt, test_FD00x.txt, RUL_FD00x.txt) in ./data
 python run.py                 # all four subsets: clean -> features -> witnesses -> agent -> work orders -> MLflow
 python retrain_demo.py        # monitor -> drift trigger -> retrain challenger -> champion/challenger gate -> promote
@@ -35,7 +37,7 @@ mlflow ui --backend-store-uri sqlite:///outputs/mlflow.db   # optional: raw MLfl
 | `pramaan/features.py` | rolling mean / std / slope over 5, 15 and 30 cycles; self-baseline drift (vectorised, causal) |
 | `pramaan/onset.py` | Mahalanobis distance from each engine's own baseline + CUSUM change-point |
 | `pramaan/physics.py` | Health Index, damage law, Bayesian fleet prior, RUL distribution |
-| `pramaan/ml.py` | quantile LightGBM, cross-conformal (CV+) Mondrian calibration, TreeSHAP drivers |
+| `pramaan/ml.py` | quantile LightGBM, out-of-fold conformalized quantile regression (Mondrian), TreeSHAP drivers |
 | `pramaan/agent.py` | evidence score, triage rules R1–R5, work-order JSON |
 | `pramaan/monitor.py` | PSI drift, witness-disagreement rate, coverage, retrain triggers |
 | `pramaan/tracking.py` | MLflow tracking, pyfunc model, registry aliases (champion / challenger / previous) |
@@ -61,3 +63,11 @@ NASA test sets are used only for the reported numbers.
 | Model report card | predicted vs true, error by zone, honesty of the ranges, baselines, ablation, published results, the witness study |
 | Data quality | flight-condition clusters, raw vs cleaned signals, sensor importance, imbalance |
 | MLOps | retraining story, champion / challenger / previous with one-click rollback (MLflow aliases), drift heatmap |
+
+## Hosted copy: repository layout
+
+The hosted console was uploaded through the GitHub web page in batches, so trained models and outputs sit in
+`upload_1/ ... upload_9/` (each mirrors the project tree, e.g. `upload_5/outputs/FD004/...`). On start-up,
+`dashboard/app.py` copies these into place (later batches overwrite earlier ones) before anything is imported.
+In a fresh local clone you can instead run `python run.py && python retrain_demo.py && python extras.py`
+to regenerate `outputs/` from the NASA data.
