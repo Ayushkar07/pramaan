@@ -17,7 +17,7 @@ if not _MARK.exists():
 
 import streamlit as st  # noqa: E402
 
-st.set_page_config(page_title="PRAMAAN · fleet console", page_icon="🛠️", layout="wide", initial_sidebar_state="expanded")
+st.set_page_config(page_title="PRAMAAN · fleet console", page_icon="🛠️", layout="wide", initial_sidebar_state="auto")
 
 from common import CSS, sidebar_brand, subsets, SUBSET_DESC  # noqa: E402
 
