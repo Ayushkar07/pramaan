@@ -1,0 +1,168 @@
+work_order_id,engine,subset,at_cycle,status,severity,rule_fired,due_in_cycles,corroborated,evidence_score,exception_reasons,evidence_check,suggested_task,data_quality
+WO-FD004-0001-230,1,FD004,230,RAISED,HIGH,R3,17,True,2.908,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0002-153,2,FD004,153,RAISED,HIGH,R3,23,True,3.238,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0004-208,4,FD004,208,AWAITING_PLANNER,MEDIUM,R2,68,False,5.14,"evidence score 5.14 > 4.65 (band 30 cyc, physics 125 vs ML 81)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0006-146,6,FD004,146,AWAITING_PLANNER,MEDIUM,R2,57,False,6.302,"evidence score 6.30 > 4.65 (band 36 cyc, physics 125 vs ML 70)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0008-248,8,FD004,248,RAISED,CRITICAL,R1,6,True,1.057,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0009-284,9,FD004,284,AWAITING_PLANNER,MEDIUM,R2,70,False,4.886,"evidence score 4.89 > 4.65 (band 41 cyc, physics 125 vs ML 94)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0012-270,12,FD004,270,RAISED,CRITICAL,R1,0,True,0.915,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0013-227,13,FD004,227,RAISED,MEDIUM,R4,62,True,4.416,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0015-168,15,FD004,168,RAISED,HIGH,R3,10,True,1.26,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0016-240,16,FD004,240,RAISED,MEDIUM,R4,110,True,0.78,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0017-334,17,FD004,334,RAISED,MEDIUM,R4,74,True,4.135,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0018-247,18,FD004,247,RAISED,MEDIUM,R4,86,True,2.411,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0021-202,21,FD004,202,RAISED,MEDIUM,R4,76,True,2.916,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0022-158,22,FD004,158,RAISED,CRITICAL,R1,3,True,1.594,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0023-162,23,FD004,162,RAISED,HIGH,R3,18,True,1.435,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0024-174,24,FD004,174,RAISED,MEDIUM,R4,87,True,2.632,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0025-486,25,FD004,486,AWAITING_PLANNER,HIGH,R2,32,False,7.004,"evidence score 7.00 > 4.65 (band 29 cyc, physics 125 vs ML 54)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0026-90,26,FD004,90,AWAITING_PLANNER,MEDIUM,R2,58,False,6.347,"evidence score 6.35 > 4.65 (band 61 cyc, physics 125 vs ML 92)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0027-144,27,FD004,144,RAISED,MEDIUM,R4,38,True,2.613,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0029-216,29,FD004,216,RAISED,MEDIUM,R4,71,True,3.977,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0030-229,30,FD004,229,RAISED,MEDIUM,R4,93,True,2.402,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0031-134,31,FD004,134,RAISED,CRITICAL,R1,0,True,1.141,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0032-260,32,FD004,260,RAISED,HIGH,R3,13,True,1.246,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0034-361,34,FD004,361,RAISED,MEDIUM,R4,66,True,4.412,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0035-278,35,FD004,278,RAISED,HIGH,R3,20,True,1.173,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0036-159,36,FD004,159,RAISED,MEDIUM,R4,48,True,4.063,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0037-345,37,FD004,345,RAISED,MEDIUM,R4,54,True,2.624,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0038-125,38,FD004,125,RAISED,CRITICAL,R1,3,True,1.63,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0039-214,39,FD004,214,RAISED,MEDIUM,R4,65,True,3.882,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0040-266,40,FD004,266,RAISED,CRITICAL,R1,2,True,1.402,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0041-414,41,FD004,414,RAISED,MEDIUM,R4,62,True,4.22,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0042-200,42,FD004,200,RAISED,HIGH,R3,18,True,1.359,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0043-120,43,FD004,120,AWAITING_PLANNER,HIGH,R2,28,False,5.747,"evidence score 5.75 > 4.65 (band 39 cyc, physics 85 vs ML 40)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0044-406,44,FD004,406,RAISED,HIGH,R3,34,True,1.583,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0047-224,47,FD004,224,RAISED,HIGH,R3,23,True,1.577,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0048-214,48,FD004,214,RAISED,MEDIUM,R4,35,True,3.212,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0049-273,49,FD004,273,RAISED,HIGH,R3,15,True,1.23,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0050-206,50,FD004,206,RAISED,MEDIUM,R4,70,True,2.93,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0051-137,51,FD004,137,RAISED,MEDIUM,R4,86,True,3.175,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0056-180,56,FD004,180,RAISED,MEDIUM,R4,50,True,3.537,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0058-185,58,FD004,185,RAISED,CRITICAL,R1,0,True,0.894,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0061-396,61,FD004,396,RAISED,HIGH,R3,27,True,1.524,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0062-240,62,FD004,240,RAISED,HIGH,R3,26,True,2.334,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0064-251,64,FD004,251,RAISED,HIGH,R3,34,True,1.955,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0065-186,65,FD004,186,RAISED,CRITICAL,R1,5,True,1.425,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0067-150,67,FD004,150,RAISED,HIGH,R3,30,True,1.772,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0068-241,68,FD004,241,RAISED,HIGH,R3,32,True,4.069,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0069-162,69,FD004,162,RAISED,CRITICAL,R1,3,True,1.298,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0070-190,70,FD004,190,RAISED,HIGH,R3,21,True,2.202,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0071-292,71,FD004,292,RAISED,CRITICAL,R1,6,True,1.483,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0073-149,73,FD004,149,RAISED,HIGH,R3,18,True,2.934,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0074-223,74,FD004,223,RAISED,MEDIUM,R4,76,True,4.334,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0075-203,75,FD004,203,RAISED,MEDIUM,R4,111,True,0.777,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0077-108,77,FD004,108,RAISED,HIGH,R3,22,True,4.224,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0078-106,78,FD004,106,AWAITING_PLANNER,MEDIUM,R2,60,False,7.037,"evidence score 7.04 > 4.65 (band 57 cyc, physics 125 vs ML 79)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0079-184,79,FD004,184,RAISED,MEDIUM,R4,77,True,4.097,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0080-112,80,FD004,112,RAISED,MEDIUM,R4,74,True,4.363,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0082-146,82,FD004,146,RAISED,CRITICAL,R1,3,True,1.498,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0083-274,83,FD004,274,RAISED,MEDIUM,R4,104,True,1.303,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0086-254,86,FD004,254,RAISED,MEDIUM,R4,54,True,2.95,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0087-167,87,FD004,167,RAISED,MEDIUM,R4,108,True,0.967,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0088-140,88,FD004,140,RAISED,MEDIUM,R4,51,True,3.649,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0089-285,89,FD004,285,RAISED,MEDIUM,R4,62,True,3.238,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0090-118,90,FD004,118,AWAITING_PLANNER,MEDIUM,R2,48,False,7.253,"evidence score 7.25 > 4.65 (band 52 cyc, physics 125 vs ML 71)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0091-144,91,FD004,144,RAISED,MEDIUM,R4,40,True,4.258,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0092-116,92,FD004,116,RAISED,MEDIUM,R4,64,True,4.106,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0093-200,93,FD004,200,RAISED,MEDIUM,R4,110,True,0.721,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0096-123,96,FD004,123,RAISED,MEDIUM,R4,65,True,4.532,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0099-237,99,FD004,237,RAISED,HIGH,R3,31,True,2.039,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0100-196,100,FD004,196,RAISED,CRITICAL,R1,0,True,1.021,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0101-166,101,FD004,166,RAISED,CRITICAL,R1,6,True,1.119,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0102-443,102,FD004,443,RAISED,CRITICAL,R1,9,True,1.123,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0103-145,103,FD004,145,RAISED,CRITICAL,R1,0,True,2.193,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0105-351,105,FD004,351,RAISED,MEDIUM,R4,67,True,3.835,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0106-148,106,FD004,148,AWAITING_PLANNER,MEDIUM,R2,58,False,4.845,"evidence score 4.85 > 4.65 (band 36 cyc, physics 125 vs ML 90)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0107-121,107,FD004,121,RAISED,MEDIUM,R4,35,True,3.848,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0110-348,110,FD004,348,AWAITING_PLANNER,MEDIUM,R2,43,False,6.328,"evidence score 6.33 > 4.65 (band 25 cyc, physics 122 vs ML 57)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0111-342,111,FD004,342,RAISED,CRITICAL,R1,6,True,1.554,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0112-88,112,FD004,88,AWAITING_PLANNER,MEDIUM,R2,62,False,4.863,"evidence score 4.86 > 4.65 (band 54 cyc, physics 125 vs ML 106)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0113-132,113,FD004,132,RAISED,CRITICAL,R1,3,True,2.08,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0114-218,114,FD004,218,RAISED,HIGH,R3,12,True,0.927,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0116-161,116,FD004,161,RAISED,CRITICAL,R1,1,True,1.111,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0118-178,118,FD004,178,RAISED,CRITICAL,R1,0,True,1.064,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0119-228,119,FD004,228,RAISED,MEDIUM,R4,70,True,2.689,,ok,Fan module inspection; check fan blade damage/imbalance,1.0
+WO-FD004-0121-194,121,FD004,194,RAISED,HIGH,R3,17,True,1.742,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0123-236,123,FD004,236,RAISED,HIGH,R3,18,True,1.446,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0124-230,124,FD004,230,RAISED,MEDIUM,R4,50,True,2.241,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0126-220,126,FD004,220,RAISED,HIGH,R3,11,True,1.691,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0129-315,129,FD004,315,RAISED,MEDIUM,R4,81,True,3.219,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0131-193,131,FD004,193,RAISED,MEDIUM,R4,59,True,3.272,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0134-266,134,FD004,266,RAISED,HIGH,R3,26,True,1.927,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0135-435,135,FD004,435,RAISED,CRITICAL,R1,0,True,0.761,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0137-291,137,FD004,291,RAISED,MEDIUM,R4,81,True,4.448,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0138-239,138,FD004,239,RAISED,MEDIUM,R4,66,True,3.175,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0140-160,140,FD004,160,RAISED,MEDIUM,R4,72,True,4.535,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0143-327,143,FD004,327,RAISED,MEDIUM,R4,41,True,3.378,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0145-102,145,FD004,102,AWAITING_PLANNER,MEDIUM,R2,55,False,6.655,"evidence score 6.66 > 4.65 (band 55 cyc, physics 125 vs ML 82)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0147-116,147,FD004,116,AWAITING_PLANNER,MEDIUM,R2,59,False,5.097,"evidence score 5.10 > 4.65 (band 32 cyc, physics 125 vs ML 83)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0149-320,149,FD004,320,AWAITING_PLANNER,MEDIUM,R2,50,False,5.078,"evidence score 5.08 > 4.65 (band 36 cyc, physics 102 vs ML 63)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0150-202,150,FD004,202,RAISED,MEDIUM,R4,38,True,2.977,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0151-285,151,FD004,285,RAISED,HIGH,R3,13,True,0.76,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0152-195,152,FD004,195,RAISED,MEDIUM,R4,83,True,2.868,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0154-122,154,FD004,122,RAISED,HIGH,R3,23,True,2.668,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0155-161,155,FD004,161,RAISED,CRITICAL,R1,0,True,1.475,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0158-171,158,FD004,171,RAISED,CRITICAL,R1,0,True,1.279,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0159-160,159,FD004,160,RAISED,HIGH,R3,11,True,1.038,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0160-122,160,FD004,122,RAISED,MEDIUM,R4,82,True,3.462,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0161-257,161,FD004,257,AWAITING_PLANNER,MEDIUM,R2,74,False,4.735,"evidence score 4.74 > 4.65 (band 37 cyc, physics 125 vs ML 93)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0162-99,162,FD004,99,AWAITING_PLANNER,MEDIUM,R2,58,False,5.821,"evidence score 5.82 > 4.65 (band 52 cyc, physics 125 vs ML 91)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0163-122,163,FD004,122,RAISED,MEDIUM,R4,86,True,3.349,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0165-178,165,FD004,178,RAISED,MEDIUM,R4,106,True,0.954,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0171-355,171,FD004,355,RAISED,MEDIUM,R4,73,True,2.727,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0172-132,172,FD004,132,RAISED,HIGH,R3,11,True,2.588,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0173-151,173,FD004,151,RAISED,CRITICAL,R1,0,True,0.962,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0174-135,174,FD004,135,RAISED,CRITICAL,R1,5,True,1.684,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0175-116,175,FD004,116,RAISED,MEDIUM,R4,69,True,3.597,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0176-185,176,FD004,185,RAISED,MEDIUM,R4,71,True,4.008,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0177-146,177,FD004,146,RAISED,CRITICAL,R1,8,True,1.74,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0178-279,178,FD004,279,RAISED,MEDIUM,R4,86,True,3.301,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0179-262,179,FD004,262,RAISED,CRITICAL,R1,2,True,0.725,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0180-367,180,FD004,367,RAISED,HIGH,R3,11,True,1.884,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0181-199,181,FD004,199,RAISED,HIGH,R3,18,True,1.003,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0183-125,183,FD004,125,RAISED,CRITICAL,R1,7,True,1.748,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0184-154,184,FD004,154,RAISED,CRITICAL,R1,2,True,1.0,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0185-203,185,FD004,203,RAISED,HIGH,R3,30,True,1.639,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0187-121,187,FD004,121,RAISED,HIGH,R3,16,True,3.096,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0189-107,189,FD004,107,RAISED,MEDIUM,R4,68,True,4.108,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0190-200,190,FD004,200,RAISED,MEDIUM,R4,35,True,3.611,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0192-203,192,FD004,203,AWAITING_PLANNER,MEDIUM,R2,66,False,5.365,"evidence score 5.36 > 4.65 (band 44 cyc, physics 117 vs ML 82)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0193-263,193,FD004,263,RAISED,MEDIUM,R4,73,True,2.459,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0194-214,194,FD004,214,RAISED,CRITICAL,R1,6,True,1.59,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0195-186,195,FD004,186,RAISED,MEDIUM,R4,104,True,1.128,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0197-196,197,FD004,196,RAISED,HIGH,R3,26,True,2.57,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0198-115,198,FD004,115,RAISED,CRITICAL,R1,0,True,1.678,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0199-177,199,FD004,177,AWAITING_PLANNER,MEDIUM,R2,51,False,6.077,"evidence score 6.08 > 4.65 (band 53 cyc, physics 125 vs ML 88)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0200-115,200,FD004,115,AWAITING_PLANNER,MEDIUM,R2,67,False,5.565,"evidence score 5.56 > 4.65 (band 50 cyc, physics 125 vs ML 93)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0201-139,201,FD004,139,AWAITING_PLANNER,MEDIUM,R2,47,False,6.108,"evidence score 6.11 > 4.65 (band 56 cyc, physics 110 vs ML 76)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0202-222,202,FD004,222,RAISED,CRITICAL,R1,1,True,0.896,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0205-95,205,FD004,95,RAISED,MEDIUM,R4,72,True,3.619,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0206-291,206,FD004,291,RAISED,MEDIUM,R4,88,True,2.719,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0208-180,208,FD004,180,AWAITING_PLANNER,MEDIUM,R2,74,False,4.701,"evidence score 4.70 > 4.65 (band 43 cyc, physics 79 vs ML 106)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0209-171,209,FD004,171,RAISED,CRITICAL,R1,2,True,1.318,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0211-206,211,FD004,206,RAISED,MEDIUM,R4,86,True,3.759,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0212-261,212,FD004,261,RAISED,MEDIUM,R4,60,True,2.194,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0213-288,213,FD004,288,RAISED,CRITICAL,R1,5,True,3.173,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0214-102,214,FD004,102,AWAITING_PLANNER,MEDIUM,R2,67,False,5.389,"evidence score 5.39 > 4.65 (band 37 cyc, physics 125 vs ML 84)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0216-264,216,FD004,264,RAISED,CRITICAL,R1,9,True,0.606,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0217-141,217,FD004,141,AWAITING_PLANNER,MEDIUM,R2,50,False,7.04,"evidence score 7.04 > 4.65 (band 51 cyc, physics 125 vs ML 73)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0219-110,219,FD004,110,RAISED,HIGH,R3,24,True,3.582,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0221-176,221,FD004,176,AWAITING_PLANNER,MEDIUM,R2,49,False,5.308,"evidence score 5.31 > 4.65 (band 44 cyc, physics 102 vs ML 68)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0222-178,222,FD004,178,RAISED,HIGH,R3,26,True,3.611,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0223-305,223,FD004,305,RAISED,HIGH,R3,33,True,2.941,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0224-152,224,FD004,152,RAISED,CRITICAL,R1,4,True,1.486,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0230-157,230,FD004,157,RAISED,MEDIUM,R4,94,True,1.629,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0231-230,231,FD004,230,RAISED,HIGH,R3,19,True,1.321,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0232-370,232,FD004,370,RAISED,MEDIUM,R4,97,True,1.687,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0234-179,234,FD004,179,RAISED,MEDIUM,R4,35,True,2.385,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0235-362,235,FD004,362,RAISED,HIGH,R3,14,True,2.159,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0236-176,236,FD004,176,RAISED,MEDIUM,R4,67,True,3.5,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0237-221,237,FD004,221,RAISED,CRITICAL,R1,7,True,1.297,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0238-177,238,FD004,177,RAISED,CRITICAL,R1,3,True,1.14,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0240-204,240,FD004,204,RAISED,HIGH,R3,18,True,1.545,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0242-112,242,FD004,112,AWAITING_PLANNER,MEDIUM,R2,70,False,5.317,"evidence score 5.32 > 4.65 (band 47 cyc, physics 125 vs ML 94)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0243-199,243,FD004,199,RAISED,MEDIUM,R4,82,True,3.908,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0244-184,244,FD004,184,RAISED,HIGH,R3,23,True,2.544,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0247-94,247,FD004,94,AWAITING_PLANNER,MEDIUM,R2,66,False,5.356,"evidence score 5.36 > 4.65 (band 50 cyc, physics 125 vs ML 96)",ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0
+WO-FD004-0248-281,248,FD004,281,RAISED,HIGH,R3,19,True,1.658,,ok,HPC borescope inspection; check compressor blade erosion/fouling,1.0

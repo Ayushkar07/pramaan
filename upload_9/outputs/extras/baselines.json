@@ -1,0 +1,226 @@
+{
+  "FD001": [
+    {
+      "model": "Fleet average (no model)",
+      "kind": "baseline",
+      "rmse": 41.956957696775305,
+      "rmse_raw_truth": 43.08052811569059,
+      "nasa_score": 33522.62125693066,
+      "note": "always predicts the average remaining life",
+      "fit_seconds": 0.0
+    },
+    {
+      "model": "Linear regression",
+      "kind": "baseline",
+      "rmse": 14.803039376350892,
+      "rmse_raw_truth": 16.32947939989982,
+      "nasa_score": 326.8657552795706,
+      "note": "same cleaned features, straight-line model",
+      "fit_seconds": 0.1
+    },
+    {
+      "model": "Random forest",
+      "kind": "baseline",
+      "rmse": 11.577549753964744,
+      "rmse_raw_truth": 12.91003821626673,
+      "nasa_score": 205.19034830636082,
+      "note": "same cleaned features, 150 trees",
+      "fit_seconds": 27.3
+    },
+    {
+      "model": "Our model WITHOUT our data cleaning",
+      "kind": "ablation",
+      "rmse": 11.60441140114513,
+      "rmse_raw_truth": 12.607769300674754,
+      "nasa_score": 185.00359659757038,
+      "note": "same LightGBM, raw sensors (no regime normalisation)",
+      "fit_seconds": 6.1
+    },
+    {
+      "model": "PRAMAAN physics witness",
+      "kind": "ours",
+      "rmse": 20.1014,
+      "rmse_raw_truth": NaN,
+      "nasa_score": NaN,
+      "note": "damage law + Bayesian fleet prior, no ML",
+      "fit_seconds": NaN
+    },
+    {
+      "model": "PRAMAAN data witness (P50)",
+      "kind": "ours",
+      "rmse": 11.4179,
+      "rmse_raw_truth": 12.5369,
+      "nasa_score": 209.5213,
+      "note": "quantile LightGBM on cleaned features",
+      "fit_seconds": NaN
+    }
+  ],
+  "FD002": [
+    {
+      "model": "Fleet average (no model)",
+      "kind": "baseline",
+      "rmse": 45.00565620186019,
+      "rmse_raw_truth": 54.11096229995376,
+      "nasa_score": 118558.46007043537,
+      "note": "always predicts the average remaining life",
+      "fit_seconds": 0.0
+    },
+    {
+      "model": "Linear regression",
+      "kind": "baseline",
+      "rmse": 14.965341810546224,
+      "rmse_raw_truth": 28.22031299895083,
+      "nasa_score": 826.7919654125699,
+      "note": "same cleaned features, straight-line model",
+      "fit_seconds": 0.2
+    },
+    {
+      "model": "Random forest",
+      "kind": "baseline",
+      "rmse": 11.369655161997688,
+      "rmse_raw_truth": 23.92344775447523,
+      "nasa_score": 568.911404313327,
+      "note": "same cleaned features, 150 trees",
+      "fit_seconds": 90.9
+    },
+    {
+      "model": "Our model WITHOUT our data cleaning",
+      "kind": "ablation",
+      "rmse": 19.940089722174566,
+      "rmse_raw_truth": 29.158079299090957,
+      "nasa_score": 2186.457285938885,
+      "note": "same LightGBM, raw sensors (no regime normalisation)",
+      "fit_seconds": 10.8
+    },
+    {
+      "model": "PRAMAAN physics witness",
+      "kind": "ours",
+      "rmse": 22.5241,
+      "rmse_raw_truth": NaN,
+      "nasa_score": NaN,
+      "note": "damage law + Bayesian fleet prior, no ML",
+      "fit_seconds": NaN
+    },
+    {
+      "model": "PRAMAAN data witness (P50)",
+      "kind": "ours",
+      "rmse": 10.871,
+      "rmse_raw_truth": 22.6552,
+      "nasa_score": 563.754,
+      "note": "quantile LightGBM on cleaned features",
+      "fit_seconds": NaN
+    }
+  ],
+  "FD003": [
+    {
+      "model": "Fleet average (no model)",
+      "kind": "baseline",
+      "rmse": 43.74711517479026,
+      "rmse_raw_truth": 45.111558170970845,
+      "nasa_score": 58297.36130469978,
+      "note": "always predicts the average remaining life",
+      "fit_seconds": 0.0
+    },
+    {
+      "model": "Linear regression",
+      "kind": "baseline",
+      "rmse": 14.525293935969108,
+      "rmse_raw_truth": 16.576048890221838,
+      "nasa_score": 319.3581127920562,
+      "note": "same cleaned features, straight-line model",
+      "fit_seconds": 0.2
+    },
+    {
+      "model": "Random forest",
+      "kind": "baseline",
+      "rmse": 11.720655845809386,
+      "rmse_raw_truth": 13.35671948395765,
+      "nasa_score": 254.37422147331276,
+      "note": "same cleaned features, 150 trees",
+      "fit_seconds": 41.7
+    },
+    {
+      "model": "Our model WITHOUT our data cleaning",
+      "kind": "ablation",
+      "rmse": 14.348776561306622,
+      "rmse_raw_truth": 15.855587694953666,
+      "nasa_score": 419.5521899177734,
+      "note": "same LightGBM, raw sensors (no regime normalisation)",
+      "fit_seconds": 7.3
+    },
+    {
+      "model": "PRAMAAN physics witness",
+      "kind": "ours",
+      "rmse": 25.019,
+      "rmse_raw_truth": NaN,
+      "nasa_score": NaN,
+      "note": "damage law + Bayesian fleet prior, no ML",
+      "fit_seconds": NaN
+    },
+    {
+      "model": "PRAMAAN data witness (P50)",
+      "kind": "ours",
+      "rmse": 11.5423,
+      "rmse_raw_truth": 13.1907,
+      "nasa_score": 267.8181,
+      "note": "quantile LightGBM on cleaned features",
+      "fit_seconds": NaN
+    }
+  ],
+  "FD004": [
+    {
+      "model": "Fleet average (no model)",
+      "kind": "baseline",
+      "rmse": 45.689043183143106,
+      "rmse_raw_truth": 54.946429150431754,
+      "nasa_score": 170818.80377292976,
+      "note": "always predicts the average remaining life",
+      "fit_seconds": 0.0
+    },
+    {
+      "model": "Linear regression",
+      "kind": "baseline",
+      "rmse": 15.820790678148473,
+      "rmse_raw_truth": 28.14586971144974,
+      "nasa_score": 1083.5503619282551,
+      "note": "same cleaned features, straight-line model",
+      "fit_seconds": 0.4
+    },
+    {
+      "model": "Random forest",
+      "kind": "baseline",
+      "rmse": 12.780936757177777,
+      "rmse_raw_truth": 25.20944985845183,
+      "nasa_score": 802.7447664919574,
+      "note": "same cleaned features, 150 trees",
+      "fit_seconds": 164.9
+    },
+    {
+      "model": "Our model WITHOUT our data cleaning",
+      "kind": "ablation",
+      "rmse": 21.846677123068112,
+      "rmse_raw_truth": 32.22091457599784,
+      "nasa_score": 3498.4342784240835,
+      "note": "same LightGBM, raw sensors (no regime normalisation)",
+      "fit_seconds": 14.9
+    },
+    {
+      "model": "PRAMAAN physics witness",
+      "kind": "ours",
+      "rmse": 22.7031,
+      "rmse_raw_truth": NaN,
+      "nasa_score": NaN,
+      "note": "damage law + Bayesian fleet prior, no ML",
+      "fit_seconds": NaN
+    },
+    {
+      "model": "PRAMAAN data witness (P50)",
+      "kind": "ours",
+      "rmse": 12.1446,
+      "rmse_raw_truth": 23.9818,
+      "nasa_score": 858.2621,
+      "note": "quantile LightGBM on cleaned features",
+      "fit_seconds": NaN
+    }
+  ]
+}
