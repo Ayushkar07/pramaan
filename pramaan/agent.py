@@ -5,7 +5,7 @@ import math
 from . import config as C
 
 RULES = [
-    ("R1", "worst = min(phys_rul, ml_p10) <= SEV_CRITICAL", "CRITICAL work order, always auto (safety)"),
+    ("R1", "worst = min(phys_rul, ml_p10) <= SEV_CRITICAL", "CRITICAL work order, always auto (safety); tagged 'verify sensors' on suspect data"),
     ("R2", "contested (evidence score > threshold) or bad_data or unseen regime", "send to planner (exception)"),
     ("R3", "ml_p10 <= SEV_HIGH", "HIGH work order"),
     ("R4", "onset or ml_p10 <= SEV_MEDIUM", "MEDIUM inspection work order"),
@@ -54,6 +54,9 @@ def triage(r, gate):
     unseen = not bool(r.get("regime_ok", True))
     if worst <= C.SEV_CRITICAL:
         sev, route, rule = "CRITICAL", "AUTO", "R1"
+        if bad or unseen:      # never hold back a CRITICAL alert, but say the evidence is suspect
+            why.append("sensor integrity check: " + ("data quality below threshold" if bad else "operating regime not seen in training")
+                       + "; verify sensors before removing the engine")
     elif (not corroborated) or bad or unseen:
         sev, route, rule = band(r["ml_p10"]), "PLANNER", "R2"
         if bad:
@@ -100,6 +103,8 @@ def work_order(r, decision, drivers, subset, versions):
                                "status": r["phys_status"]},
         "corroborated": decision["corroborated"], "evidence_score": decision["evidence"],
         "exception_reasons": decision["reasons"],
+        "evidence_check": ("verify sensors first: CRITICAL raised on suspect data"
+                           if decision["rule"] == "R1" and (bool(r.get("bad_data", False)) or not bool(r.get("regime_ok", True))) else "ok"),
         "top_drivers": drv,
         "suggested_task": suggest_task(drivers),
         "data_quality": round(float(r.get("dq_recent", 1.0)), 3),

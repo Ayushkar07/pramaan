@@ -57,7 +57,8 @@ def validate_schema(df):
 
 
 def _fill_short_gaps(df, cols, limit):
-    """Forward-fill NaN runs of length <= limit inside each engine. Longer runs are left as NaN."""
+    """Causal repair: forward-fill at most `limit` consecutive missing cycles inside each engine, using past values only.
+    Readings after the first `limit` cycles of a gap stay missing (and are flagged), so nothing depends on future rows."""
     out = df[cols].copy()
     filled = 0
     for c in cols:
@@ -65,12 +66,10 @@ def _fill_short_gaps(df, cols, limit):
         isna = s.isna()
         if not isna.any():
             continue
-        run_id = (isna != isna.shift()).cumsum()
-        run_len = isna.groupby([df["unit"], run_id]).transform("sum")
-        short = isna & (run_len <= limit)
-        ff = s.groupby(df["unit"]).ffill()
-        out.loc[short, c] = ff[short]
-        filled += int(short.sum() - out.loc[short, c].isna().sum())
+        ff = s.groupby(df["unit"]).ffill(limit=limit)
+        take = isna & ff.notna()
+        out.loc[take, c] = ff[take]
+        filled += int(take.sum())
     return out, filled
 
 

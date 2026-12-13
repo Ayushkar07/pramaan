@@ -76,7 +76,7 @@ with t2:
                     text=[f"{v:.0%}" for v in cov["below"]], textposition="outside")
         show(style(fig, 340, f"{sub}: coverage by zone (calibrated separately per zone)", barmode="group", yaxis_tickformat=".0%", yaxis_range=[0, 1.05],
                    xaxis_title="predicted RUL zone"))
-    note("The ranges come from cross-conformal calibration: each zone gets its own correction, learned on out-of-fold predictions. "
+    note("The ranges come from conformalized quantile regression: each risk zone gets its own correction, learned on out-of-fold predictions and applied to the final model. "
          "On the NASA test engines coverage is 73–78%, a little under the promised 80% on the last-cycle snapshot; on held-out engines over their "
          "whole life it is 78–83%. We report this gap rather than hide it.")
 

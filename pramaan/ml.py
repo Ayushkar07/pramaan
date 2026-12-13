@@ -1,4 +1,5 @@
-"""Data witness: quantile gradient boosting (LightGBM) + split-conformal calibration (CQR) + TreeSHAP drivers."""
+"""Data witness: quantile gradient boosting (LightGBM) + conformalized quantile regression calibrated on out-of-fold
+predictions (Mondrian, per risk zone; corrections applied to the final model, not fold-specific CV+) + TreeSHAP drivers."""
 import numpy as np
 import pandas as pd
 import lightgbm as lgb
@@ -65,9 +66,11 @@ class DataWitness:
         P = self.raw(X)
         z = self._zone(P[:, 1])
         qlo = np.array([self.q_lo[g] for g in z]); qhi = np.array([self.q_hi[g] for g in z])
+        mid = np.clip(P[:, 1], 0, None)
         lo = np.clip(P[:, 0] - qlo, 0, None)
         hi = P[:, 2] + qhi
-        return pd.DataFrame({"ml_p10": lo, "ml_p50": np.clip(P[:, 1], 0, None), "ml_p90": hi}, index=X.index)
+        lo, hi = np.minimum(lo, mid), np.maximum(hi, mid)       # always 0 <= P10 <= P50 <= P90
+        return pd.DataFrame({"ml_p10": lo, "ml_p50": mid, "ml_p90": hi}, index=X.index)
 
     def drivers(self, X, top=3):
         """TreeSHAP contributions of the median model, summed per physical sensor."""

@@ -50,7 +50,7 @@ with t1:
             ("ok", "2 · Batch 1: 20 FD001 engines", f"disagreement {mons[0]['disagreement_rate']:.0%} · drift {mons[0]['psi_drifted_share']:.0%} of features → quiet"),
             ("alert", "3 · Batch 2: 50 FD003 engines", f"new fan fault: disagreement {mons[1]['disagreement_rate']:.0%} vs 20% normal · "
                                                      f"{len(mons[1]['psi_drifted_features'])}/20 features drifted → RETRAIN"),
-            ("alert", "4 · Challenger v2 + gate", "retrained on FD001 + batch 2; must beat v1 on unseen test engines, keep coverage, add no misses"),
+            ("alert", "4 · Challenger v2 + gate", "retrained on FD001 + batch 2; must beat v1 on held-out validation engines, keep coverage, add no misses"),
             ("ok", "5 · Promoted", f"error score per engine {v1['nasa_score_per_engine']:.2f} → {v2['nasa_score_per_engine']:.2f}; v1 kept as 'previous'"),
             ("ok", "6 · Batch 3: 50 new FD003", f"disagreement back to {mons[2]['disagreement_rate']:.0%} → quiet"),
         ]
@@ -77,7 +77,12 @@ with t1:
             show(style(fig, 320, "Once failures are known: truth inside the 80% range", legend_bottom=False, yaxis_tickformat=".0%", yaxis_range=[0, 1.05]).update_layout(margin=dict(r=90)))
         pt = pd.DataFrame({f"v1 on {k.replace('_test', ' test')}": tr[0]["per_test"][k] for k in tr[0]["per_test"]} |
                           {f"v2 on {k.replace('_test', ' test')}": tr[1]["per_test"][k] for k in tr[1]["per_test"]}).T
-        st.markdown("**Promotion gate: champion vs challenger on official test engines neither model trained on**")
+        va1, va2 = tr[0].get("validation"), tr[1].get("validation")
+        if va1 and va2:
+            st.markdown(f"**Promotion gate (decided on held-out validation engines, never trained on):** error score per engine "
+                        f"{va1['nasa_score_per_engine']:.2f} → {va2['nasa_score_per_engine']:.2f} · coverage {va1['coverage_80']:.0%} → {va2['coverage_80']:.0%} · "
+                        f"urgent missed {va1['missed_urgent']} → {va2['missed_urgent']}")
+        st.markdown("**Official NASA test engines, scored once after the decision**")
         show_cols = ["rmse", "nasa_score", "coverage_80", "route_planner", "missed_urgent"]
         st.dataframe(pt[show_cols].rename(columns={"rmse": "RMSE", "nasa_score": "NASA score", "coverage_80": "coverage", "route_planner": "planner rate",
                                                    "missed_urgent": "urgent missed"}).style.format(precision=2), width="stretch")
@@ -115,7 +120,9 @@ with t2:
                         pd.DataFrame([{"time": datetime.now().isoformat(timespec="seconds"), "model": "pramaan-fleet", "champion": r["version"], "previous": old}]) \
                             .to_csv(f, mode="a", header=not f.exists(), index=False)
                         st.rerun()
-    note("The live service always loads `models:/pramaan-fleet@champion`, so a rollback is one alias change: no redeploy, and the old model is never deleted.")
+    note("A serving process would load `models:/pramaan-fleet@champion`, so a rollback is one alias change with no redeploy, and old versions are never deleted. "
+         "In this console the alias change is recorded in the registry (or simulated in the session when no MLflow store is attached); "
+         "the other pages run on the per-fleet models, so a rollback here does not change their predictions.")
     st.markdown("**Per-fleet models**")
     rows = [{"model": r["model"], "version": r["version"], "aliases": ", ".join(r["aliases"]), "run": r["run_name"],
              "test RMSE": r["metrics"].get("test_rmse"), "NASA score": r["metrics"].get("test_nasa_score"), "coverage": r["metrics"].get("test_coverage_80"),

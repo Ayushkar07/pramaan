@@ -8,7 +8,7 @@ from common import OUT, current_subset, kpis, load_fleet, page_title, tag
 sub = current_subset()
 snap, met, _ = load_fleet(sub)
 gate = met["info"]["gate"]
-page_title(f"Planner queue · {sub}", "Only the cases the agent could not trust reach a human. Each decision is logged as a labelled example for the next retraining run.")
+page_title(f"Planner queue · {sub}", "Only the cases the agent could not trust reach a human. Each decision is logged for audit; inspection outcomes, not approvals, would become training data.")
 q = snap[snap.route == "PLANNER"].sort_values("ml_p10")
 dec_file = OUT / "planner_decisions.csv"
 done = pd.read_csv(dec_file) if dec_file.exists() else pd.DataFrame(columns=["subset", "engine"])
@@ -50,7 +50,7 @@ if len(q):
                 row = pd.DataFrame([{"time": datetime.now().isoformat(timespec="seconds"), "subset": sub, "engine": int(u),
                                      "ml_p50": round(r.ml_p50, 1), "phys_p50": round(r.phys_p50, 1), "decision": choice, "note": note}])
                 row.to_csv(dec_file, mode="a", header=not dec_file.exists(), index=False)
-                st.success(f"Logged '{choice}' for engine {u}. It becomes a labelled example for the next retraining run.")
+                st.success(f"Logged '{choice}' for engine {u}. It is kept in the audit log.")
 if dec_file.exists():
     st.markdown("**Decision log**")
     st.dataframe(pd.read_csv(dec_file).tail(15), width="stretch", hide_index=True)

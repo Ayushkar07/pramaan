@@ -150,7 +150,11 @@ def load_fleet(sub):
     d = OUT / sub
     snap = pd.read_csv(d / "fleet_snapshot.csv")
     met = json.loads((d / "metrics.json").read_text())
-    wos = {p.stem: json.loads(p.read_text()) for p in (d / "work_orders").glob("*.json")}
+    packed = d / "work_orders.json"
+    if packed.exists():
+        wos = json.loads(packed.read_text())
+    else:
+        wos = {p.stem: json.loads(p.read_text()) for p in (d / "work_orders").glob("*.json")}
     return snap, met, wos
 
 
